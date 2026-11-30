@@ -503,3 +503,21 @@ Recursive calls use stack memory for each function call.
 - Calculating the total character counts beforehand is unnecessary.
 
 **Pattern Used:** Two Pointers (String Traversal)
+
+
+# Date: November 30, 2026
+
+**Problem:** Goal Parser Interpretation — LeetCode 1678
+
+**Why I got stuck:**
+
+- Explored alternative approaches, including using replace(), and compared their performance.
+- After getting the solution accepted, questioned whether repeated string concatenation made my approach inefficient.
+
+**What I learned:**
+
+- Java strings are immutable, so repeated concatenation may involve copying the accumulated result.
+- StringBuilder can build a string efficiently by appending characters or strings.
+- A shorter solution using replace() can also work, but shorter code does not always mean better performance.
+
+**Pattern Used:** String Traversal / Simulation
