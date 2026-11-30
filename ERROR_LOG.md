@@ -521,3 +521,22 @@ Recursive calls use stack memory for each function call.
 - A shorter solution using replace() can also work, but shorter code does not always mean better performance.
 
 **Pattern Used:** String Traversal / Simulation
+
+
+# Date: November 30, 2026
+
+**Problem:** Pivot Index — LeetCode 724
+
+**Why I got stuck:**
+
+- Initially used a prefix sum array to store cumulative sums.
+- Had errors in updating the left and right sums.
+- Didn't understand how to avoid storing cumulative sums while still finding the left and right sums.
+
+**What I learned:**
+
+- Calculate the total sum first, then update the right sum by subtracting the current element.
+- Maintain the left sum as I move through the array and check whether left sum equals right sum.
+- Avoid storing cumulative sums when the required information can be maintained using variables.
+
+**Pattern Used:** Prefix Sum / Running Sum
