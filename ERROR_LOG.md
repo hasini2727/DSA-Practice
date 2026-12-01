@@ -540,3 +540,22 @@ Recursive calls use stack memory for each function call.
 - Avoid storing cumulative sums when the required information can be maintained using variables.
 
 **Pattern Used:** Prefix Sum / Running Sum
+
+
+# Date: December 1, 2026
+
+**Problem:** Valid Anagram — LeetCode 242
+
+**Why I got stuck:**
+
+- Initially used a boolean array, which only marked whether a character existed and didn't track its frequency.
+- Updated to an integer array but checked only characters in t, which could miss nonzero frequencies at other positions.
+- Tried maintaining a separate count to avoid the second loop, but my logic only toggled array values instead of tracking actual frequency differences.
+
+**What I learned:**
+
+- Character frequency can be tracked using ASCII values or character indexing.
+- Incrementing for characters in s and decrementing for characters in t helps compare their frequencies.
+- Checking all 26 array positions ensures every character frequency difference is zero.
+
+**Pattern Used:** Character Frequency Counting / Frequency Array
