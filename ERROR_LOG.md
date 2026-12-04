@@ -559,3 +559,10 @@ Recursive calls use stack memory for each function call.
 - Checking all 26 array positions ensures every character frequency difference is zero.
 
 **Pattern Used:** Character Frequency Counting / Frequency Array
+
+
+# Date: December 4, 2026
+
+**Problem:** Ransom Note — LeetCode 383
+
+**Pattern Used:** Frequency Counting
